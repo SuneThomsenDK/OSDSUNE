@@ -4,6 +4,7 @@
         <title>OSDeploy | Sune Thomsen</title>
         <link>https://www.osdsune.com</link>
         <description>OSDeploy Blog</description>
+        <language>en-us</language>
         <atom:link href="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/test.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title>Centralized Windows App Management</title>
@@ -11,6 +12,7 @@
             <description>In this blog post, you will learn how to centrally manage Windows App settings on Windows devices using the Microsoft Intune Settings Catalog...</description>
             <guid isPermaLink="true">https://www.osdsune.com/home/blog/microsoft-intune/centralized-windows-app-management</guid>
             <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+            <enclosure url="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/Images/CentralizedWindowsAppManagement.png" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
