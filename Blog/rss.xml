@@ -12,7 +12,7 @@
             <description>In this blog post, you will learn how to centrally manage Windows App settings on Windows devices using the Microsoft Intune Settings Catalog...</description>
             <guid isPermaLink="false">https://www.osdsune.com/home/blog/microsoft-intune/centralized-windows-app-management</guid>
             <pubDate>Thu, 06 Nov 2026 12:50:00 GMT</pubDate>
-            <enclosure length="1000000" type="image/jpeg" url="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/9cd7a7ace26d6c7989caecfbcf2249bc5557a572/Blog/Images/CentralizedWindowsAppManagement.png"/>
+            <enclosure length="1000000" type="image/jpeg" url="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/Images/CentralizedWindowsAppManagement.png"/>
         </item>
     </channel>
 </rss>
