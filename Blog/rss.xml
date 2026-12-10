@@ -1,17 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>OSDeploy | Sune Thomsen</title>
         <link>https://www.osdsune.com</link>
         <description>OSDeploy Blog</description>
-        <atom:link href="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/rss.xml" rel="self" type="application/rss+xml"/>
+        <language>en-us</language>
+        <atom:link href="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/test.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title>Centralized Windows App Management</title>
             <link>https://www.osdsune.com/home/blog/microsoft-intune/centralized-windows-app-management</link>
             <description>In this blog post, you will learn how to centrally manage Windows App settings on Windows devices using the Microsoft Intune Settings Catalog...</description>
-            <guid isPermaLink="false">https://www.osdsune.com/home/blog/microsoft-intune/centralized-windows-app-management</guid>
+            <guid isPermaLink="true">https://www.osdsune.com/home/blog/microsoft-intune/centralized-windows-app-management</guid>
             <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-            <enclosure length="1000000" type="image/jpeg" url="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/Images/CentralizedWindowsAppManagement.png"/>
+            <enclosure url="https://raw.githubusercontent.com/SuneThomsenDK/OSDSUNE/refs/heads/master/Blog/Images/CentralizedWindowsAppManagement.png" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
